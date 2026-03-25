@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+ <html lang="zh-CN">
+ <head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ <title>简约壁纸库</title>
+ <style>
+   * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+   }
+   body {
+     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+     background: #f7f8fa;
+     color: #333;
+     padding: 20px;
+   }
+   .container {
+     max-width: 1200px;
+     margin: 0 auto;
+   }
+   header {
+     text-align: center;
+     margin: 40px 0;
+   }
+   header h1 {
+     font-size: 28px;
+     font-weight: 500;
+     margin-bottom: 10px;
+   }
+   header p {
+     color: #888;
+     font-size: 15px;
+   }
+   .wallpaper-grid {
+     display: grid;
+     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+     gap: 24px;
+   }
+   .wall-item {
+     background: #fff;
+     border-radius: 14px;
+     overflow: hidden;
+     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+     transition: transform 0.2s;
+     cursor: pointer;
+   }
+   .wall-item:hover {
+     transform: translateY(-4px);
+   }
+   .wall-img {
+     width: 100%;
+     height: 180px;
+     object-fit: cover;
+     background: #e9eef6;
+   }
+   .wall-info {
+     padding: 14px;
+   }
+   .wall-title {
+     font-size: 15px;
+     font-weight: 500;
+     margin-bottom: 4px;
+   }
+   .wall-desc {
+     font-size: 12px;
+     color: #999;
+   }
+   footer {
+     text-align: center;
+     margin-top: 60px;
+     color: #bbb;
+     font-size: 13px;
+   }
+ </style>
+ </head>
+ <body>
+ <div class="container">
+   <header>
+     <h1>简约壁纸</h1>
+     <p>干净、舒适、适合日常使用</p>
+   </header>
+   <div class="wallpaper-grid">
+     <div class="wall-item">
+       <div class="wall-img" style="background:#d7e2f7;"></div>
+       <div class="wall-info">
+         <div class="wall-title">淡蓝渐变</div>
+         <div class="wall-desc">简约干净 · 护眼</div>
+       </div>
+     </div>
+     <div class="wall-item">
+       <div class="wall-img" style="background:#f0e6f6;"></div>
+       <div class="wall-info">
+         <div class="wall-title">淡紫温柔</div>
+         <div class="wall-desc">柔和 · 高级</div>
+       </div>
+     </div>
+     <div class="wall-item">
+       <div class="wall-img" style="background:#e6f7f0;"></div>
+       <div class="wall-info">
+         <div class="wall-title">清新淡绿</div>
+         <div class="wall-desc">自然 · 清爽</div>
+       </div>
+     </div>
+     <div class="wall-item">
+       <div class="wall-img" style="background:#f6f0e6;"></div>
+       <div class="wall-info">
+         <div class="wall-title">暖米白</div>
+         <div class="wall-desc">温暖 · 极简</div>
+       </div>
+     </div>
+     <div class="wall-item">
+       <div class="wall-img" style="background:#e6e6e6;"></div>
+       <div class="wall-info">
+         <div class="wall-title">高级浅灰</div>
+         <div class="wall-desc">商务 · 耐看</div>
+       </div>
+     </div>
+     <div class="wall-item">
+       <div class="wall-img" style="background:#333;"></div>
+       <div class="wall-info">
+         <div class="wall-title">纯黑极简</div>
+         <div class="wall-desc">深夜模式专用</div>
+       </div>
+     </div>
+   </div>
+   <footer>
+     © 简约壁纸 | 干净即高级
+   </footer>
+ </div>
+ </body>
+ </html>
